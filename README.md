@@ -1,6 +1,6 @@
 # RegFCM — A Regularized Fuzzy C-Means Clustering Technique for Brain MRI Segmentation
 
-RegFCM modifies the standard Fuzzy C-Means (FCM) objective with a distance-adaptive penalty term β/(1 + α‖x − μ‖²), which reshapes the membership-weighted centroid update in a distance-dependent way. A Gaussian spatial smoothing step enforces neighbourhood consistency, and centroids are updated with Adam gradient descent. RegFCM is evaluated on the BrainWeb simulated phantom for tissue segmentation (CSF, GM, WM) and on the BraTS 2021 dataset for whole-tumour segmentation across 1,251 subjects.
+RegFCM modifies the standard Fuzzy C-Means (FCM) objective with a distance-adaptive penalty term $β/(1 + α‖x − μ‖²)$, which reshapes the membership-weighted centroid update in a distance-dependent way. A Gaussian spatial smoothing step enforces neighbourhood consistency, and centroids are updated with Adam gradient descent. RegFCM is evaluated on the BrainWeb simulated phantom for tissue segmentation (CSF, GM, WM) and on the BraTS 2021 dataset for whole-tumour segmentation across 1,251 subjects.
 
 Associated paper:
 
@@ -150,15 +150,3 @@ df['Dice'] = df['Dice'].astype(float)
 print(df['Dice'].mean())    # → 0.7469
 print(df['Dice'].median())  # → 0.8495
 ```
-
----
-
-## Contact
-
-For any queries, comments or suggestions please contact Rasel Mondal or Tanmay Basu (tanmay.basu87 at gmail dot com).
-
----
-
-## Citation
-
-The paper is currently under review. Citation details will be added upon publication.
